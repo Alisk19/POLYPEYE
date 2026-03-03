@@ -1,0 +1,55 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Inter", ui-sans-serif, system-ui, sans-serif;
+
+  --color-primary: #136dec;
+  --color-secondary: #00ff9d;
+  --color-accent: #324867;
+  
+  --color-background-light: #f6f7f8;
+  --color-background-dark: #101822;
+  --color-bg-main: #0a0a0a;
+  --color-bg-panel: #141414;
+  --color-bg-surface: #1f1f1f;
+  
+  --color-surface-dark: #1a2433;
+  --color-surface-light: #ffffff;
+  --color-surface-highlight: #233348;
+  
+  --color-border-dark: #233348;
+  --color-border-light: #e2e8f0;
+  
+  --color-text-main: #ffffff;
+  --color-text-muted: #92a9c9;
+  
+  --color-success: #22c55e;
+  --color-danger: #ef4444;
+  --color-alert-red: #ff2a2a;
+}
+
+@layer utilities {
+  .scrollbar-thin::-webkit-scrollbar {
+    width: 8px;
+    height: 8px;
+  }
+  .scrollbar-thin::-webkit-scrollbar-track {
+    background: transparent;
+  }
+  .scrollbar-thin::-webkit-scrollbar-thumb {
+    background: var(--color-border-dark);
+    border-radius: 4px;
+  }
+  .scrollbar-thin::-webkit-scrollbar-thumb:hover {
+    background: var(--color-accent);
+  }
+}
+
+body {
+  @apply bg-background-light dark:bg-background-dark text-slate-900 dark:text-slate-100 font-sans antialiased;
+}
+
+html {
+  scroll-behavior: smooth;
+}
